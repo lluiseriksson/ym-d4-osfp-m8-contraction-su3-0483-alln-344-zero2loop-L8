@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "4D D4 Yang-Mills Cycle #18: First OS-Positive RG Fixed-Point Curvature Contraction (m=8,10), W_v16 Sweep Across SU(2..10) & All-N (SU(3) 0.48315, C_0=3.44), First Exact Zero-2-Loop 4D Action, and Live L=8 SU(3) Glueball"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluís"
+date-released: "2026-12-03"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/ym-d4-osfp-m8-contraction-su3-0483-alln-344-zero2loop-L8"
